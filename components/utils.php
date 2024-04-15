@@ -90,3 +90,39 @@ $education = array(
                         Secondary education provided a strong foundation across disciplines, nurturing curiosity and passion for learning. Activities and societies enriched educational experience, fostering personal growth for future academic and professional endeavors.",
     ]
 );
+
+$experience = array(
+    [
+        'position' => 'CEO / Software Engineer',
+        'year' => 'Jul 2021 - Present',
+        'company' => 'NdeTek',
+        'description' => "Leading NdeTek, a startup focused on bringing technology to Africa, starting with Cameroon. Driving strategic planning, business development, and overall operations. Leveraging emerging technologies to develop scalable solutions tailored to local needs. Collaborating with communities, universities, and businesses to foster digital literacy and entrepreneurship. Committed to revolutionizing Africa's tech sector and empowering individuals and businesses. Join us on this exciting journey of transformation.",
+    ],
+
+    [
+        'position' => 'Coordinator at ODC Buea',
+        'year' => 'Apr - Aug, 2023',
+        'company' => 'Orange Digital Center (ODC) Buea',
+        'description' => "Led 1-month internship program in fullstack web development. Organized activities, guided participants, and ensured program execution. Facilitated hackathons and coding battles, fostering creativity and problem-solving. Completed web development projects, refining technical expertise. Worked with HTML 5, CSS 3, JavaScript, React.js, Node.js, and MongoDB. Contributed to robust and scalable web applications, optimizing performance and user experiences. ODC Buea experience fueled passion for impactful solutions and solidified career path as a fullstack software engineer.",
+    ],
+
+    [
+        'position' => 'React Native Intern at MickMaq | Building Ecommerce Mobile App',
+        'year' => 'Jan - Jul, 2023',
+        'company' => 'MICKmaq LLC',
+        'description' => "React Native Intern at MickMaq, actively involved in the development of an ecommerce mobile app. Applied skills gained from completing a comprehensive React Native course on Udemy. Collaborated remotely using React Native, Typescript, Git, Bitbucket, and Jira to deliver high-quality code and meet project milestones. Contributed to creating a seamless user experience and driving app functionality. Passionate about leveraging technology to create innovative solutions that enhance the ecommerce industry.",
+    ],
+
+    [
+        'position' => 'Backend Laravel Developer Intern at Opuvia',
+        'year' => 'Jul - Oct, 2022',
+        'company' => 'Opuvia, Douala',
+        'description' => "Served as a Backend Laravel Developer Intern at Opuvia, actively contributing to the development of backend systems. Leveraged my skills and knowledge gained from hands-on experience and coursework in Laravel development. Collaborated with the team to deliver efficient and scalable solutions. Worked with PHP, Laravel, Git, and Trello to ensure smooth project execution and meet objectives. Committed to driving excellence in backend development and supporting Opuvia's mission to deliver innovative solutions.",
+    ],
+    [
+        'position' => "Web Development Intern at O'prime Inc",
+        'year' => 'Sep -  Oct, 2021',
+        'company' => "O'Prime, Douala",
+        'description' => "Completed a 1-month internship at O'prime Inc, gaining valuable experience in web development. Collaborated with the team to create dynamic and responsive websites. Utilized HTML, CSS, JavaScript and PHP to build a paper web application that contained past exam papers for institutions in Cameroon. Assisted in database management and integration using MySQL. Contributed to testing, debugging, and optimizing website performance. This internship at O'prime Inc enhanced my skills and provided hands-on experience in the field of web development."
+    ],
+);
