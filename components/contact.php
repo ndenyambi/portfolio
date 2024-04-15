@@ -65,7 +65,7 @@
                 <textarea class="form-control" id="message" rows="5" placeholder="Message"></textarea>
             </div>
             <div class="my-3">
-                <div class="loading">Loading...</div>
+                <div class="loading">Sending...</div>
                 <div class="error-message"></div>
                 <div class="sent-message">Your message has been sent. Thank you!</div>
             </div>
