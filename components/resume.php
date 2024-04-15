@@ -4,9 +4,17 @@
 <section id="resume" class="resume">
     <div class="container">
 
-        <div class="section-title">
-            <h2>Resume</h2>
-            <p>Check My Resume</p>
+        <div class="d-lg-flex justify-content-between">
+            <div class="section-title">
+                <h2>Resume</h2>
+                <p>Check My Resume</p>
+            </div>
+            <div class="my-5 my-lg-0">
+                <a href="./resume.pdf" class="button" download="nfor_nde_nyambi_resume.pdf">
+                    <i class="bi bi-download"></i>
+                    <span>Download Resume</span>
+                </a>
+            </div>
         </div>
 
         <div class="row">
