@@ -126,3 +126,51 @@ $experience = array(
         'description' => "Completed a 1-month internship at O'prime Inc, gaining valuable experience in web development. Collaborated with the team to create dynamic and responsive websites. Utilized HTML, CSS, JavaScript and PHP to build a paper web application that contained past exam papers for institutions in Cameroon. Assisted in database management and integration using MySQL. Contributed to testing, debugging, and optimizing website performance. This internship at O'prime Inc enhanced my skills and provided hands-on experience in the field of web development."
     ],
 );
+
+$services = array(
+    [
+        'title' => 'Web Application Development',
+        'icon' => 'code-alt',
+        'description' => 'Offer end-to-end web application development services using modern technologies and frameworks such as React.js, Next.js, Node.js, and Laravel. Develop custom solutions tailored to clients\' specific needs and requirements.',
+    ],
+    [
+        'title' => 'Front-end Development',
+        'icon' => 'desktop',
+        'description' => 'Provide front-end development services, creating responsive and user-friendly interfaces. Utilize HTML5, CSS3, JavaScript, and frameworks like React.js to build engaging and interactive web experiences.',
+    ],
+    [
+        'title' => 'Back-end Development',
+        'icon' => 'server',
+        'description' => 'Offer back-end development services, building robust and scalable server-side solutions using technologies like Node.js, Nest.js, and Laravel. Develop APIs, implement database integrations, and handle server-side logic.',
+    ],
+    [
+        'title' => 'Full-stack Development',
+        'icon' => 'code-alt',
+        'description' => 'Provide comprehensive full-stack development services, taking care of both front-end and back-end aspects of web application development. Offer a seamless end-to-end development experience for clients.',
+    ],
+    [
+        'title' => 'E-commerce Development',
+        'icon' => 'cart',
+        'description' => 'Specialize in developing e-commerce solutions, utilizing platforms such as WordPress, Magento, or custom-built solutions. Create secure and feature-rich online stores, integrating payment gateways, inventory management, and order processing systems.',
+    ],
+    [
+        'title' => 'Database Design and Optimization',
+        'icon' => 'data',
+        'description' => 'Offer expertise in database design and optimization, ensuring efficient and scalable data storage solutions. Utilize technologies like MySQL and MongoDB to design and optimize databases for high performance.',
+    ],
+    [
+        'title' => 'Version Control and Collaboration',
+        'icon' => 'git-branch',
+        'description' => 'Provide guidance and support in implementing version control systems like Git, GitHub, GitLab, or Bitbucket. Help clients streamline their development processes, improve collaboration, and ensure code quality.',
+    ],
+    [
+        'title' => 'Pentesting & Hacking',
+        'icon' => 'shield',
+        'description' => 'Offer penetration testing & hacking services to identify and address security vulnerabilities within web applications, networks, or systems. Conduct thorough assessments, vulnerability scanning, and ethical hacking to enhance clients\' security posture and protect against potential threats.',
+    ],
+    [
+        'title' => 'Microsoft Office',
+        'icon' => 'file',
+        'description' => 'Provide support and expertise in office work using Microsoft Word and Excel. Assist clients with document formatting, template creation, data analysis, and spreadsheet management.',
+    ],
+);
