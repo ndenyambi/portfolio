@@ -46,7 +46,7 @@
 
                 <h1><a href="index.php">Nfor Nde Nyambi</a></h1>
                 <!-- Uncomment below if you prefer to use an image logo -->
-                <!-- <a href="index.html" class="mr-auto"><img src="assets/img/logo.png" alt="" class="img-fluid"></a> -->
+                <!-- <a href="index.php" class="mr-auto"><img src="assets/img/logo.png" alt="Nfor Nde Nyambi" class="img-fluid"></a> -->
                 <h2 class="text-center text-lg-start">I'm a passionate <span>Fullstack Software Engineer</span> from Cameroon</h2>
 
                 <nav id="navbar" class="navbar">
