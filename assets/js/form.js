@@ -3,6 +3,7 @@ const fields = ["name", "email", "subject", "message"];
 const data = {};
 const error = document.querySelector(".error-message");
 const loader = document.querySelector(".loading");
+const success = document.querySelector(".sent-message");
 const submitButton = form.querySelector('button[type="submit"]');
 
 function isValidEmail(email) {
@@ -25,17 +26,31 @@ form.addEventListener("submit", async function (e) {
     loader.classList.add("d-block");
     submitButton.disabled = true;
 
+    // Set receivers email address
+    data.to = "nfor.nde@ndetek.com";
     // Send API request
-    const res = await axios.post("/components/process.php", data, {
-      headers: {
-        "Content-Type": "application/json",
-        Accept: "application/json",
-      },
-    });
-    console.log(res.data);
-
+    const res = await axios.post(
+      "https://api.papers.ndetek.com/portfolio",
+      data,
+      {
+        headers: {
+          "Content-Type": "application/json",
+          Accept: "application/json",
+        },
+      }
+    );
+    success.classList.add("d-block");
     loader.classList.remove("d-block");
     submitButton.disabled = false;
+    // Clear input fields
+    for (let field of fields) {
+      form.querySelector(`#${field}`).value = "";
+    }
+
+    // Remove success alert after 3s
+    setTimeout(function () {
+      success.classList.remove("d-block");
+    }, 10000);
   } catch (err) {
     error.classList.add("d-block");
     loader.classList.remove("d-block");
