@@ -10,7 +10,7 @@
                 <p>Check My Resume</p>
             </div>
             <div class="my-5 my-lg-0">
-                <a href="./resume.pdf" class="button" download="nfor_nde_nyambi_resume.pdf">
+                <a href="./new_resume.pdf" class="button" download="nfor_nde_nyambi_resume.pdf">
                     <i class="bi bi-download"></i>
                     <span>Download Resume</span>
                 </a>
