@@ -1,4 +1,4 @@
-<?php include_once "./utils.php" ?>
+<?php include_once "./components/utils.php" ?>
 
 <!DOCTYPE html>
 <html lang="en">
@@ -9,10 +9,6 @@
 
     <title>Nfor Nde Nyambi - Portfolio</title>
     <meta content="Explore my portfolio showcasing a collection of my creative design projects, web development work, and digital artwork. Get inspired by my innovative solutions and diverse range of skills." name="description">
-
-    <!-- Favicons -->
-    <link href="assets/img/favicon.png" rel="icon">
-    <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
 
     <!-- Google Fonts -->
     <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i" rel="stylesheet">
@@ -27,6 +23,18 @@
 
     <!-- Template Main CSS File -->
     <link href="assets/css/style.css" rel="stylesheet">
+
+    <!-- Open Graph Tags -->
+    <meta property="og:title" content="Nfor Nde Nyambi - Portfolio">
+    <meta property="og:description" content="Explore my portfolio showcasing a collection of my creative design projects, web development work, and digital artwork. Get inspired by my innovative solutions and diverse range of skills.">
+    <meta property="og:url" content="https://nde.ndetek.com">
+    <meta property="og:image" content="https://nde.ndetek.com/assets/img/og-image.jpg">
+    <meta property="og:image:alt" content="Nfor Nde Nyambi">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Nfor Nde Nyambi - Portfolio">
+
+    <!-- Favicons -->
+    <?php include_once "./components/favicons.php" ?>
 </head>
 
 <body>
