@@ -32,7 +32,7 @@
                     <?php echo $personal['title']; ?>
                 </h2>
                 <p class="text-lg text-gray-600 mb-6">
-                    Welcome! I'm <?php echo $personal['name']; ?>, a passionate fullstack software engineer with <?php echo date('Y') - 2020; ?>+ years of professional experience. I hold a <?php echo $personal['degree']; ?> in Software Engineering and have a strong foundation in various programming languages and technologies.
+                    Welcome! I'm <?php echo $personal['name']; ?>, a passionate senior software engineer with <?php echo date('Y') - 2020; ?>+ years of professional experience. I hold a <?php echo $personal['degree']; ?> in Software Engineering and have a strong foundation in various programming languages and technologies.
                 </p>
                 <p class="text-lg text-gray-600 mb-6">
                     I specialize in front-end development, utilizing HTML5, CSS3, JavaScript, and TypeScript to create stunning and responsive user interfaces. I'm proficient in popular frameworks and libraries such as React.js and Next.js, which I leverage to build dynamic and interactive web applications.

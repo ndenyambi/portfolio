@@ -5,7 +5,27 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title><?php echo $title ?? 'Nfor Nde Nyambi - Portfolio'; ?></title>
-    <meta name="description" content="Passionate Fullstack Software Engineer with expertise in React, Node.js, Laravel, and modern web technologies.">
+    <meta name="description" content="Passionate Senior Software Engineer with expertise in React, Node.js, Laravel, and modern web technologies.">
+
+    <meta name="author" content="Nfor Nde Nyambi">
+    <link rel="canonical" href="https://nde.ndetek.com/">
+
+    <!-- Open Graph (Facebook, LinkedIn, etc.) -->
+    <meta property="og:title" content="Nfor Nde Nyambi - Portfolio">
+    <meta property="og:description" content="Passionate Senior Software Engineer with expertise in React, Node.js, Laravel, and modern web technologies.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://nde.ndetek.com/">
+    <meta property="og:image" content="https://nde.ndetek.com/assets/img/og-image.jpg">
+    <meta property=" og:site_name" content="Nfor Nde Nyambi - Portfolio">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Nfor Nde Nyambi - Portfolio">
+    <meta name="twitter:description" content="Passionate Senior Software Engineer with expertise in React, Node.js, Laravel, and modern web technologies.">
+    <meta name="twitter:image" content="https://nde.ndetek.com/assets/img/og-image.jpg">
+
+    <link rel="icon" href="/assets/img/icon.png" type="image/png">
+
 
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -170,7 +190,7 @@
                 <div>
                     <h3 class="text-2xl font-bold gradient-text mb-4">@Nde</h3>
                     <p class="text-gray-400">
-                        Passionate Fullstack Software Engineer building innovative solutions for the web.
+                        Passionate Senior Software Engineer building innovative solutions for the web.
                     </p>
                 </div>
 
