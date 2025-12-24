@@ -14,7 +14,7 @@ class Data
             'website' => 'https://ndetek.com',
             'degree' => 'Bachelor of Technology',
             'freelance' => 'Available',
-            'image' => '/assets/img/nde.jpeg',
+            'image' => '/assets/img/nde.png',
             'resume' => '/assets/docs/nfor_nde_resume.pdf'
         ];
     }

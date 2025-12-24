@@ -15,14 +15,14 @@
     <meta property="og:description" content="Passionate Senior Software Engineer with expertise in React, Node.js, Laravel, and modern web technologies.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://nde.ndetek.com/">
-    <meta property="og:image" content="https://nde.ndetek.com/assets/img/og-image.jpg">
+    <meta property="og:image" content="https://nde.ndetek.com/assets/img/nde.png">
     <meta property=" og:site_name" content="Nfor Nde Nyambi - Portfolio">
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Nfor Nde Nyambi - Portfolio">
     <meta name="twitter:description" content="Passionate Senior Software Engineer with expertise in React, Node.js, Laravel, and modern web technologies.">
-    <meta name="twitter:image" content="https://nde.ndetek.com/assets/img/og-image.jpg">
+    <meta name="twitter:image" content="https://nde.ndetek.com/assets/img/nde.png">
 
     <link rel="icon" href="/assets/img/icon.png" type="image/png">
 
@@ -126,7 +126,7 @@
             <div class="flex justify-between items-center h-16">
                 <!-- Logo -->
                 <a href="/" class="text-2xl font-bold gradient-text">
-                    @Nde
+                    <img src="/assets/img/logo.png" alt="Nfor Nde Nyambi" class="w-20 object-contain">
                 </a>
 
                 <!-- Desktop Menu -->
@@ -188,7 +188,9 @@
             <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
                 <!-- About -->
                 <div>
-                    <h3 class="text-2xl font-bold gradient-text mb-4">@Nde</h3>
+                    <h3 class="text-2xl font-bold gradient-text mb-4">
+                        <img src="/assets/img/logo_2.png" alt="Nfor Nde Nyambi" class="w-36 object-cover">
+                    </h3>
                     <p class="text-gray-400">
                         Passionate Senior Software Engineer building innovative solutions for the web.
                     </p>
