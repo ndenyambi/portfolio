@@ -1,160 +1,136 @@
 <?php ob_start(); ?>
 
 <!-- Hero Section -->
-<section class="py-20 bg-gradient-to-br from-blue-50 via-purple-50 to-pink-50">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="text-center mb-12">
-            <h1 class="text-5xl md:text-6xl font-bold text-gray-900 mb-6">
+<section class="py-20 relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 relative z-10">
+        <div class="text-center mb-4 space-y-3">
+            <h1 class="text-4xl sm:text-6xl font-extrabold text-white">
                 Get In <span class="gradient-text">Touch</span>
             </h1>
-            <p class="text-xl text-gray-600 max-w-3xl mx-auto">
-                Have a project in mind or just want to say hi? Feel free to reach out!
+            <p class="text-slate-400 max-w-2xl mx-auto text-base sm:text-lg">
+                Let's discuss new projects, leadership roles, or collaboration opportunities.
             </p>
         </div>
     </div>
 </section>
 
-<!-- Contact Section -->
-<section class="py-20 bg-white fade-in-section">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+<!-- Contact Form and Details -->
+<section class="pb-24 reveal-on-scroll">
+    <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-start">
+            
             <!-- Contact Info -->
-            <div>
-                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6">
-                    Let's talk about your project
-                </h2>
-                <p class="text-lg text-gray-600 mb-8">
-                    I'm always interested in hearing about new projects and opportunities. Whether you have a question or just want to say hi, I'll try my best to get back to you!
-                </p>
-
-                <!-- Contact Cards -->
-                <div class="space-y-6">
-                    <!-- Email -->
-                    <div class="flex items-start space-x-4 p-6 bg-gradient-to-r from-blue-50 to-purple-50 rounded-2xl card-hover">
-                        <div class="bg-white p-4 rounded-full">
-                            <i class="fas fa-envelope text-primary text-2xl"></i>
-                        </div>
-                        <div>
-                            <h3 class="text-lg font-semibold text-gray-900 mb-1">Email</h3>
-                            <a href="mailto:<?php echo $personal['email']; ?>" class="text-primary hover:underline">
-                                <?php echo $personal['email']; ?>
-                            </a>
-                        </div>
-                    </div>
-
-                    <!-- Phone -->
-                    <div class="flex items-start space-x-4 p-6 bg-gradient-to-r from-purple-50 to-pink-50 rounded-2xl card-hover">
-                        <div class="bg-white p-4 rounded-full">
-                            <i class="fas fa-phone text-primary text-2xl"></i>
-                        </div>
-                        <div>
-                            <h3 class="text-lg font-semibold text-gray-900 mb-1">Phone</h3>
-                            <a href="tel:<?php echo $personal['phone']; ?>" class="text-primary hover:underline">
-                                <?php echo $personal['phone']; ?>
-                            </a>
-                        </div>
-                    </div>
-
-                    <!-- Location -->
-                    <div class="flex items-start space-x-4 p-6 bg-gradient-to-r from-pink-50 to-blue-50 rounded-2xl card-hover">
-                        <div class="bg-white p-4 rounded-full">
-                            <i class="fas fa-map-marker-alt text-primary text-2xl"></i>
-                        </div>
-                        <div>
-                            <h3 class="text-lg font-semibold text-gray-900 mb-1">Location</h3>
-                            <p class="text-gray-700"><?php echo $personal['city']; ?></p>
-                        </div>
-                    </div>
+            <div class="lg:col-span-5 space-y-8">
+                <div class="space-y-4">
+                    <h2 class="text-2xl sm:text-3xl font-extrabold text-white">Let's talk about your next project</h2>
+                    <p class="text-slate-400 leading-relaxed text-sm sm:text-base">
+                        Feel free to drop a message or reach out on any of my channels. I'm always open to talking about software engineering architecture, integrations, and performance optimizations.
+                    </p>
                 </div>
 
-                <!-- Social Links -->
-                <div class="mt-8">
-                    <h3 class="text-xl font-semibold text-gray-900 mb-4">Connect with me</h3>
-                    <div class="flex gap-4">
-                        <?php foreach ($socials as $platform => $url): ?>
-                            <a href="<?php echo $url; ?>" target="_blank" class="w-12 h-12 bg-gradient-to-r from-blue-500 to-purple-500 rounded-full flex items-center justify-center text-white hover:shadow-lg transition-all transform hover:scale-110">
-                                <i class="fab fa-<?php echo $platform; ?> text-xl"></i>
-                            </a>
-                        <?php endforeach; ?>
+                <div class="grid grid-cols-1 gap-6">
+                    <!-- Email Card -->
+                    <div class="glass-panel p-6 rounded-2xl border border-white/5 shadow-lg flex items-start space-x-4">
+                        <div class="w-12 h-12 rounded-xl bg-brand-500/10 border border-brand-500/20 flex items-center justify-center text-brand-500 text-xl flex-shrink-0">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-sm font-bold text-slate-300">Email Address</h3>
+                            <a href="mailto:<?php echo htmlspecialchars($personal['email']); ?>" class="text-base font-semibold text-brand-400 hover:underline"><?php echo htmlspecialchars($personal['email']); ?></a>
+                        </div>
+                    </div>
+
+                    <!-- Phone Card -->
+                    <div class="glass-panel p-6 rounded-2xl border border-white/5 shadow-lg flex items-start space-x-4">
+                        <div class="w-12 h-12 rounded-xl bg-brand-500/10 border border-brand-500/20 flex items-center justify-center text-brand-500 text-xl flex-shrink-0">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-sm font-bold text-slate-300">Phone Number</h3>
+                            <a href="tel:<?php echo htmlspecialchars(str_replace(' ', '', $personal['phone'])); ?>" class="text-base font-semibold text-brand-400 hover:underline"><?php echo htmlspecialchars($personal['phone']); ?></a>
+                        </div>
+                    </div>
+
+                    <!-- Location Card -->
+                    <div class="glass-panel p-6 rounded-2xl border border-white/5 shadow-lg flex items-start space-x-4">
+                        <div class="w-12 h-12 rounded-xl bg-brand-500/10 border border-brand-500/20 flex items-center justify-center text-brand-500 text-xl flex-shrink-0">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-sm font-bold text-slate-300">Location</h3>
+                            <p class="text-base font-semibold text-slate-200"><?php echo htmlspecialchars($personal['city']); ?></p>
+                        </div>
                     </div>
                 </div>
             </div>
 
-            <!-- Contact Form -->
-            <div class="bg-gray-50 p-8 rounded-3xl shadow-lg">
-                <form id="contact-form" class="space-y-6">
-                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                        <div>
-                            <label for="name" class="block text-sm font-semibold text-gray-700 mb-2">
-                                Your Name *
-                            </label>
-                            <input type="text" id="name" name="name" required class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all">
+            <!-- Contact Form Card -->
+            <div class="lg:col-span-7">
+                <div class="glass-panel p-8 sm:p-10 rounded-3xl border border-white/5 shadow-2xl">
+                    <form id="contact-form" class="space-y-6">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div class="space-y-2">
+                                <label for="name" class="block text-sm font-medium text-slate-400">Your Name *</label>
+                                <input type="text" id="name" name="name" required class="w-full px-4 py-3 bg-white/5 border border-white/10 rounded-xl focus:border-brand-500 focus:ring-1 focus:ring-brand-500/50 outline-none text-white transition-all text-sm">
+                            </div>
+                            <div class="space-y-2">
+                                <label for="email" class="block text-sm font-medium text-slate-400">Your Email *</label>
+                                <input type="email" id="email" name="email" required class="w-full px-4 py-3 bg-white/5 border border-white/10 rounded-xl focus:border-brand-500 focus:ring-1 focus:ring-brand-500/50 outline-none text-white transition-all text-sm">
+                            </div>
                         </div>
 
-                        <div>
-                            <label for="email" class="block text-sm font-semibold text-gray-700 mb-2">
-                                Your Email *
-                            </label>
-                            <input type="email" id="email" name="email" required class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all">
+                        <div class="space-y-2">
+                            <label for="subject" class="block text-sm font-medium text-slate-400">Subject *</label>
+                            <input type="text" id="subject" name="subject" required class="w-full px-4 py-3 bg-white/5 border border-white/10 rounded-xl focus:border-brand-500 focus:ring-1 focus:ring-brand-500/50 outline-none text-white transition-all text-sm">
                         </div>
-                    </div>
 
-                    <div>
-                        <label for="subject" class="block text-sm font-semibold text-gray-700 mb-2">
-                            Subject *
-                        </label>
-                        <input type="text" id="subject" name="subject" required class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all">
-                    </div>
+                        <div class="space-y-2">
+                            <label for="message" class="block text-sm font-medium text-slate-400">Message *</label>
+                            <textarea id="message" name="message" rows="5" required class="w-full px-4 py-3 bg-white/5 border border-white/10 rounded-xl focus:border-brand-500 focus:ring-1 focus:ring-brand-500/50 outline-none text-white transition-all resize-none text-sm"></textarea>
+                        </div>
 
-                    <div>
-                        <label for="message" class="block text-sm font-semibold text-gray-700 mb-2">
-                            Message *
-                        </label>
-                        <textarea id="message" name="message" rows="6" required class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all resize-none"></textarea>
-                    </div>
+                        <!-- Status Messages -->
+                        <div id="form-loading" class="hidden text-center py-2">
+                            <div class="inline-block animate-spin rounded-full h-8 w-8 border-4 border-brand-500 border-t-transparent"></div>
+                            <p class="text-xs text-slate-400 mt-2">Sending message...</p>
+                        </div>
 
-                    <!-- Status Messages -->
-                    <div id="form-loading" class="hidden text-center">
-                        <div class="inline-block animate-spin rounded-full h-8 w-8 border-4 border-primary border-t-transparent"></div>
-                        <p class="text-gray-600 mt-2">Sending message...</p>
-                    </div>
+                        <div id="form-success" class="hidden bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 px-4 py-3 rounded-xl text-sm">
+                            <i class="fas fa-check-circle mr-2"></i>
+                            <span>Message sent successfully! I'll get back to you soon.</span>
+                        </div>
 
-                    <div id="form-success" class="hidden bg-green-50 border border-green-200 text-green-800 px-4 py-3 rounded-xl">
-                        <i class="fas fa-check-circle mr-2"></i>
-                        <span>Message sent successfully! I'll get back to you soon.</span>
-                    </div>
+                        <div id="form-error" class="hidden bg-rose-500/10 border border-rose-500/20 text-rose-400 px-4 py-3 rounded-xl text-sm">
+                            <i class="fas fa-exclamation-circle mr-2"></i>
+                            <span id="error-message">Something went wrong. Please try again.</span>
+                        </div>
 
-                    <div id="form-error" class="hidden bg-red-50 border border-red-200 text-red-800 px-4 py-3 rounded-xl">
-                        <i class="fas fa-exclamation-circle mr-2"></i>
-                        <span id="error-message">Something went wrong. Please try again.</span>
-                    </div>
-
-                    <button type="submit" class="w-full gradient-bg text-white px-8 py-4 rounded-xl font-semibold hover:opacity-90 transition-opacity">
-                        Send Message
-                    </button>
-                </form>
+                        <button type="submit" class="w-full py-4 bg-brand-500 hover:bg-brand-600 text-white font-semibold rounded-xl shadow-lg shadow-brand-500/10 transition-colors">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
             </div>
+
         </div>
     </div>
 </section>
 
-<!-- Map Section (Optional) -->
-<section class="py-20 bg-gray-50 fade-in-section">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="text-center mb-12">
-            <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-                Find Me Here
-            </h2>
-            <p class="text-lg text-gray-600">Based in <?php echo $personal['city']; ?></p>
+<!-- Maps Section -->
+<section class="py-24 bg-dark-100/50 border-t border-white/5 reveal-on-scroll">
+    <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
+        <div class="max-w-3xl mx-auto text-center mb-16 space-y-3">
+            <h2 class="text-3xl font-bold text-white">Find Me Here</h2>
+            <p class="text-slate-400">Based in <?php echo htmlspecialchars($personal['city']); ?></p>
         </div>
 
-        <div class="bg-white p-4 rounded-3xl shadow-lg">
-            <div class="aspect-video w-full rounded-2xl overflow-hidden bg-gray-200">
+        <div class="glass-panel p-3 rounded-3xl border border-white/5 shadow-2xl">
+            <div class="aspect-video w-full rounded-2xl overflow-hidden bg-slate-900 border border-white/5">
                 <iframe
                     src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d127236.94937778394!2d9.185366999999999!3d4.153333!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1061250ba68e0ae1%3A0xf99208447008e7f1!2sBuea!5e0!3m2!1sen!2scm!4v1234567890123!5m2!1sen!2scm"
                     width="100%"
                     height="100%"
-                    style="border:0;"
+                    style="border:0; filter: invert(90%) hue-rotate(180deg);"
                     allowfullscreen=""
                     loading="lazy"
                     referrerpolicy="no-referrer-when-downgrade">

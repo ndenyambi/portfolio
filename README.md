@@ -107,7 +107,7 @@ To configure the contact form email, edit `classes/controllers/ContactController
 
 ```php
 // Line 30
-$to = 'nfor.nde@ndetek.com'; // Change to your email
+$to = 'nfornde8@gmail.com'; // Change to your email
 ```
 
 ### Personal Information
@@ -253,7 +253,7 @@ Personal use. All rights reserved.
 
 ## Support
 
-For questions or issues, contact: nfor.nde@ndetek.com
+For questions or issues, contact: nfornde8@gmail.com
 
 ---
 

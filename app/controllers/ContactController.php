@@ -41,7 +41,7 @@ class ContactController extends BaseController
         }
 
         // Send email
-        $to = 'nfor.nde@ndetek.com';
+        $to = 'nfornde8@gmail.com';
         $emailSubject = "Portfolio Contact: {$subject}";
         $emailBody = "Name: {$name}\nEmail: {$email}\n\nMessage:\n{$message}";
         $headers = "From: {$email}\r\nReply-To: {$email}";
