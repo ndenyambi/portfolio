@@ -1,3 +1,5 @@
+> **Note:** This is an earlier iteration of my portfolio site, kept here for history. See my current portfolio at https://nde.ndetek.com.
+
 # Modern Portfolio Website - Setup Guide
 
 A modern, responsive portfolio website built with OOP PHP, Tailwind CSS, and smooth animations.
